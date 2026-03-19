@@ -1,0 +1,26 @@
+{
+  "name": "agent-team",
+  "version": "0.1.0",
+  "description": "Multi-agent collaboration & debate framework powered by Cursor Cloud Agents API",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "agent-team": "dist/ui/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/ui/cli.ts",
+    "test": "tsx test/e2e.test.ts"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "inquirer": "^12.4.2",
+    "ora": "^8.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
